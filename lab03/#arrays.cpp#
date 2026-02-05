@@ -1,0 +1,29 @@
+/*
+/ Skeleton File for ARRAYS.CPP for CS16, UCSB
+/ Copyright © 2026 by Ziad Matni. All rights reserved.
+/
+*/
+
+// DO NOT MODIFY THESE NEXT 6 LINES - DO NOT ADD TO THEM
+#include <iostream> // for cout, cin
+#include <fstream>  // for ifstream
+#include <cstdlib>  // for exit
+using namespace std;
+#include "headers.h"    // contains the function declarations
+#include "constants.h"  // contains 4 global variables
+
+int main( )
+{
+  // DO NOT MODIFY THESE NEXT 3 LINES - DO NOT ADD TO THEM
+    ifstream ifs;
+    int size = MAXSIZE, array[MAXSIZE];
+    getArray(ifs, FILENAME, array, size);
+
+    print_Array(array, size);
+    max = maxArray(array, size);
+    min = minArray(array, size);
+
+    return 0;
+}
+
+

@@ -1,0 +1,16 @@
+// change.cpp
+// Faith Harper
+// A481P60
+
+#include <iostream>
+using namespace std;
+
+void compute_coins(int amount); {
+     while (0 < amount < 100)
+    
+}
+
+int main() {
+ 
+ return 0;
+}
